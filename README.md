@@ -16,7 +16,7 @@
 
 把下面这句话连同链接发给你的 Agent。
 
-> 请从 https://github.com/1632163262-dotcom/sun-shaozhen-text-reading/tree/main/sun-shaozhen-text-reading 安装 `sun-shaozhen-text-reading` Skill，保留 SKILL.md 和整个 references 目录。装好后告诉我如何在当前客户端调用。
+> 请从 https://github.com/ShishangyouhaiLab/sun-shaozhen-text-reading/tree/main/sun-shaozhen-text-reading 安装 `sun-shaozhen-text-reading` Skill，保留 SKILL.md 和整个 references 目录。装好后告诉我如何在当前客户端调用。
 
 安装后的问法示例
 
@@ -24,7 +24,7 @@
 
 > $sun-shaozhen-text-reading 《背影》为什么写到父亲「向左微倾」，紧接着就写「这时」我流泪？我把相关段落贴在下面。请从具体动作和叙述顺序解释。
 
-想接着备课，可以追加「先解读，再给我三个能带学生回到原句的课堂问题」。各客户端的安装目录和调用方式可能不同。也可以下载[仓库 ZIP](https://github.com/1632163262-dotcom/sun-shaozhen-text-reading/archive/refs/heads/main.zip)，解压后把同名 Skill 文件夹复制到 Codex 项目的 `.agents/skills/` 目录。
+想接着备课，可以追加「先解读，再给我三个能带学生回到原句的课堂问题」。各客户端的安装目录和调用方式可能不同。也可以下载[仓库 ZIP](https://github.com/ShishangyouhaiLab/sun-shaozhen-text-reading/archive/refs/heads/main.zip)，解压后把同名 Skill 文件夹复制到 Codex 项目的 `.agents/skills/` 目录。
 
 ## 在普通 AI 对话中使用
 
@@ -32,7 +32,7 @@
 
 ## 怎么反馈
 
-欢迎通过[本仓库的 Issues](https://github.com/1632163262-dotcom/sun-shaozhen-text-reading/issues) 或你看到这份分享的原帖反馈。请告诉我你问了哪篇课文、哪一句解释有帮助，以及哪一句说得太满或证据不足。
+欢迎通过[本仓库的 Issues](https://github.com/ShishangyouhaiLab/sun-shaozhen-text-reading/issues) 或你看到这份分享的原帖反馈。请告诉我你问了哪篇课文、哪一句解释有帮助，以及哪一句说得太满或证据不足。
 
 ## 资料来源
 
